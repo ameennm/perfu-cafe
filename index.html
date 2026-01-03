@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Perfu Cafe - A Café of Scents. Discover artisanal perfumes crafted with passion and precision. Premium fragrances for the discerning connoisseur.">
+    <meta name="keywords" content="perfume, fragrance, artisanal perfume, luxury scents, premium perfume, Perfu Cafe">
+    <title>Perfu Cafe | A Café of Scents - Premium Artisanal Perfumes</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p><i class="fas fa-gift"></i> Free Shipping on Orders Over ₹999 | Use Code: <strong>SCENT15</strong> for 15%
+            Off</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <img src="logo.svg" alt="Perfu Cafe Logo" class="logo-img">
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#shop" class="nav-link">Shop <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#for-him">For Him</a></li>
+                            <li><a href="#for-her">For Her</a></li>
+                            <li><a href="#unisex">Unisex</a></li>
+                            <li><a href="#gift-sets">Gift Sets</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#collections" class="nav-link">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Our Story</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <button class="nav-action-btn" id="search-btn" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="#account" class="nav-action-btn" aria-label="Account">
+                    <i class="fas fa-user"></i>
+                </a>
+                <button class="nav-action-btn cart-btn" id="cart-btn" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="search-modal">
+        <div class="search-modal-content">
+            <button class="search-close" id="search-close">&times;</button>
+            <h3>Search Our Collection</h3>
+            <form class="search-form">
+                <input type="text" placeholder="Search for perfumes, notes, or collections..." class="search-input">
+                <button type="submit" class="search-submit"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically inserted -->
+        </div>
+        <div class="cart-empty" id="cart-empty">
+            <i class="fas fa-shopping-bag"></i>
+            <p>Your cart is empty</p>
+            <a href="#shop" class="btn btn-primary">Start Shopping</a>
+        </div>
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">₹0</span>
+            </div>
+            <p class="cart-note">Shipping & taxes calculated at checkout</p>
+            <button class="btn btn-primary btn-block">Checkout</button>
+            <button class="btn btn-outline btn-block">View Cart</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-slider">
+                <div class="hero-slide active" style="background-image: url('hero_banner.png');">
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content container">
+                        <span class="hero-subtitle animate-fadeInUp">House of NC</span>
+                        <h1 class="hero-title animate-fadeInUp">A Café of Scents</h1>
+                        <p class="hero-text animate-fadeInUp">Experience the artistry of perfumery with our handcrafted
+                            fragrances. Each scent tells a story, crafted with passion and precision.</p>
+                        <div class="hero-buttons animate-fadeInUp">
+                            <a href="#shop" class="btn btn-primary btn-lg">Explore Collection</a>
+                            <a href="#about" class="btn btn-outline-light btn-lg">Our Story</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll to Discover</span>
+                <div class="scroll-indicator"></div>
+            </div>
+        </section>
+
+        <!-- Features Bar -->
+        <section class="features-bar">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-flask"></i>
+                        <div class="feature-text">
+                            <h4>Artisan Crafted</h4>
+                            <p>Premium ingredients, handcrafted with care</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-leaf"></i>
+                        <div class="feature-text">
+                            <h4>Cruelty Free</h4>
+                            <p>Never tested on animals</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-truck"></i>
+                        <div class="feature-text">
+                            <h4>Free Shipping</h4>
+                            <p>On orders above ₹999</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-undo"></i>
+                        <div class="feature-text">
+                            <h4>Easy Returns</h4>
+                            <p>30-day return policy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories section" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Discover</span>
+                    <h2 class="section-title">Shop by Category</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="categories-grid">
+                    <a href="#for-him" class="category-card">
+                        <div class="category-img"
+                            style="background-image: url('WhatsApp Image 2026-01-03 at 12.22.19 AM.jpeg');"></div>
+                        <div class="category-overlay">
+                            <h3>For Him</h3>
+                            <span class="category-count">12 Products</span>
+                        </div>
+                    </a>
+                    <a href="#for-her" class="category-card">
+                        <div class="category-img"
+                            style="background-image: url('WhatsApp Image 2026-01-03 at 12.22.18 AM.jpeg');"></div>
+                        <div class="category-overlay">
+                            <h3>For Her</h3>
+                            <span class="category-count">15 Products</span>
+                        </div>
+                    </a>
+                    <a href="#unisex" class="category-card category-card-large">
+                        <div class="category-img"
+                            style="background-image: url('WhatsApp Image 2026-01-03 at 12.22.19 AM (1).jpeg');"></div>
+                        <div class="category-overlay">
+                            <h3>Unisex</h3>
+                            <span class="category-count">8 Products</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="products section" id="shop">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Bestsellers</span>
+                    <h2 class="section-title">Our Signature Scents</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Product Tabs -->
+                <div class="product-tabs">
+                    <button class="tab-btn active" data-filter="all">All</button>
+                    <button class="tab-btn" data-filter="for-him">For Him</button>
+                    <button class="tab-btn" data-filter="for-her">For Her</button>
+                    <button class="tab-btn" data-filter="unisex">Unisex</button>
+                </div>
+
+                <div class="products-grid" id="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="for-him">
+                        <div class="product-badge">Bestseller</div>
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.19 AM.jpeg" alt="Midnight Oud">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="1"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="1"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">For Him</span>
+                            <h3 class="product-name">Midnight Oud</h3>
+                            <p class="product-notes">Oud, Amber, Sandalwood</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(48)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹1,499</span>
+                                <span class="price-original">₹1,999</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="for-her">
+                        <div class="product-badge new">New</div>
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.18 AM.jpeg" alt="Rose Noir">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="2"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="2"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">For Her</span>
+                            <h3 class="product-name">Rose Noir</h3>
+                            <p class="product-notes">Bulgarian Rose, Musk, Vetiver</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(62)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹1,299</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card" data-category="unisex">
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.19 AM (1).jpeg" alt="Café Absolute">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="3"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="3"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Unisex</span>
+                            <h3 class="product-name">Café Absolute</h3>
+                            <p class="product-notes">Coffee, Vanilla, Tonka Bean</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(35)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹1,199</span>
+                                <span class="price-original">₹1,599</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card" data-category="for-him">
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.18 AM (1).jpeg" alt="Gentleman's Reserve">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="4"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="4"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">For Him</span>
+                            <h3 class="product-name">Gentleman's Reserve</h3>
+                            <p class="product-notes">Leather, Tobacco, Bergamot</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(41)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹1,699</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card" data-category="for-her">
+                        <div class="product-badge">Bestseller</div>
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.18 AM.jpeg" alt="Jasmine Dreams">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="5"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="5"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">For Her</span>
+                            <h3 class="product-name">Jasmine Dreams</h3>
+                            <p class="product-notes">Jasmine, Ylang-Ylang, White Musk</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(89)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹999</span>
+                                <span class="price-original">₹1,299</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card" data-category="unisex">
+                        <div class="product-badge new">New</div>
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.19 AM.jpeg" alt="Amber Elixir">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="6"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="6"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Unisex</span>
+                            <h3 class="product-name">Amber Elixir</h3>
+                            <p class="product-notes">Amber, Saffron, Cedarwood</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(27)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹1,899</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card" data-category="for-her">
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.18 AM (1).jpeg" alt="Velvet Petals">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="7"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="7"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">For Her</span>
+                            <h3 class="product-name">Velvet Petals</h3>
+                            <p class="product-notes">Peony, Iris, Pink Pepper</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(33)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹1,149</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card" data-category="for-him">
+                        <div class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-01-03 at 12.22.19 AM (1).jpeg" alt="Black Vetiver">
+                            <div class="product-actions">
+                                <button class="action-btn quick-view-btn" data-product="8"><i
+                                        class="fas fa-eye"></i></button>
+                                <button class="action-btn add-to-cart-btn" data-product="8"><i
+                                        class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">For Him</span>
+                            <h3 class="product-name">Black Vetiver</h3>
+                            <p class="product-notes">Vetiver, Black Pepper, Cypress</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(56)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">₹1,399</span>
+                                <span class="price-original">₹1,799</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <a href="#all-products" class="btn btn-outline btn-lg">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotional Banner -->
+        <section class="promo-banner">
+            <div class="promo-overlay"></div>
+            <div class="container">
+                <div class="promo-content">
+                    <span class="promo-subtitle">Limited Time Offer</span>
+                    <h2 class="promo-title">The Signature Collection</h2>
+                    <p class="promo-text">Experience our exclusive set of 5 premium fragrances at an unbeatable price.
+                        Perfect for gifting or exploring new scents.</p>
+                    <div class="promo-price">
+                        <span class="promo-price-original">₹7,495</span>
+                        <span class="promo-price-current">₹4,999</span>
+                    </div>
+                    <a href="#gift-sets" class="btn btn-primary btn-lg">Shop Gift Set</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections Section -->
+        <section class="collections section" id="collections">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Explore</span>
+                    <h2 class="section-title">Our Collections</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="collections-grid">
+                    <div class="collection-card">
+                        <div class="collection-image" style="background-image: url('collection_banner.png');"></div>
+                        <div class="collection-content">
+                            <span class="collection-count">6 Scents</span>
+                            <h3>The Classic Collection</h3>
+                            <p>Timeless fragrances inspired by vintage perfumery traditions</p>
+                            <a href="#classic" class="btn btn-outline-dark">Explore</a>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-image"
+                            style="background-image: url('WhatsApp Image 2026-01-03 at 12.22.18 AM (1).jpeg');"></div>
+                        <div class="collection-content">
+                            <span class="collection-count">5 Scents</span>
+                            <h3>The Oriental Collection</h3>
+                            <p>Rich, warm fragrances with exotic spices and resins</p>
+                            <a href="#oriental" class="btn btn-outline-dark">Explore</a>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-image"
+                            style="background-image: url('WhatsApp Image 2026-01-03 at 12.22.19 AM (1).jpeg');"></div>
+                        <div class="collection-content">
+                            <span class="collection-count">4 Scents</span>
+                            <h3>The Fresh Collection</h3>
+                            <p>Light, invigorating scents for everyday elegance</p>
+                            <a href="#fresh" class="btn btn-outline-dark">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="about_section.png" alt="Our Perfumery">
+                        <div class="about-badge">
+                            <span class="badge-num">10+</span>
+                            <span class="badge-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <span class="section-subtitle">Our Story</span>
+                        <h2 class="section-title">The Art of Scent Making</h2>
+                        <div class="section-divider section-divider-left"></div>
+                        <p class="about-text">
+                            At Perfu Cafe, we believe that every fragrance tells a story. Founded with a passion for
+                            authentic perfumery, our house blends traditional craftsmanship with contemporary
+                            sensibilities.
+                        </p>
+                        <p class="about-text">
+                            Each of our scents is meticulously crafted using the finest ingredients sourced from around
+                            the world. From the Bulgarian rose fields to the sandalwood forests of India, we bring you
+                            the essence of nature in every bottle.
+                        </p>
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>100% Authentic Ingredients</span>
+                            </div>
+                            <div class="about-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Handcrafted in Small Batches</span>
+                            </div>
+                            <div class="about-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Sustainable & Ethical Sourcing</span>
+                            </div>
+                        </div>
+                        <a href="#story" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What They Say</span>
+                    <h2 class="section-title">Customer Love</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The Midnight Oud is absolutely divine! The longevity is incredible
+                            - I receive compliments all day. Perfu Cafe has become my go-to for premium fragrances."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">R</div>
+                            <div class="author-info">
+                                <h4>Rahul S.</h4>
+                                <span>Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Rose Noir is my signature scent now. It's elegant, long-lasting,
+                            and I always get asked what perfume I'm wearing. The packaging is also beautiful!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">P</div>
+                            <div class="author-info">
+                                <h4>Priya M.</h4>
+                                <span>Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"Bought the gift set for my husband's birthday. He absolutely loved
+                            it! The quality is premium and the scents are unique. Will definitely order again."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">A</div>
+                            <div class="author-info">
+                                <h4>Ananya K.</h4>
+                                <span>Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-nav">
+                    <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Feed -->
+        <section class="instagram section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">@perfucafe</span>
+                    <h2 class="section-title">Follow Us on Instagram</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="instagram-grid">
+                    <a href="#" class="instagram-item">
+                        <img src="WhatsApp Image 2026-01-03 at 12.22.18 AM.jpeg" alt="Instagram Post">
+                        <div class="instagram-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="instagram-item">
+                        <img src="WhatsApp Image 2026-01-03 at 12.22.18 AM (1).jpeg" alt="Instagram Post">
+                        <div class="instagram-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="instagram-item">
+                        <img src="WhatsApp Image 2026-01-03 at 12.22.19 AM.jpeg" alt="Instagram Post">
+                        <div class="instagram-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="instagram-item">
+                        <img src="WhatsApp Image 2026-01-03 at 12.22.19 AM (1).jpeg" alt="Instagram Post">
+                        <div class="instagram-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="#" class="instagram-item instagram-cta">
+                        <div class="instagram-cta-content">
+                            <i class="fab fa-instagram"></i>
+                            <span>Follow Us</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h2>Join the Scent Journey</h2>
+                        <p>Subscribe to receive exclusive offers, new arrivals, and fragrance tips.</p>
+                    </div>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-about">
+                        <img src="logo.svg" alt="Perfu Cafe" class="footer-logo">
+                        <p>A Café of Scents - Where every fragrance tells a story. Experience the art of perfumery with
+                            our handcrafted collections.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#shop">Shop All</a></li>
+                            <li><a href="#collections">Collections</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Customer Care</h4>
+                        <ul>
+                            <li><a href="#faq">FAQs</a></li>
+                            <li><a href="#shipping">Shipping & Delivery</a></li>
+                            <li><a href="#returns">Returns & Exchanges</a></li>
+                            <li><a href="#track">Track Order</a></li>
+                            <li><a href="#size-guide">Size Guide</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Get in Touch</h4>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Perfume Street, Mumbai, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@perfucafe.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sat: 10AM - 7PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Perfu Cafe. All Rights Reserved. | House of NC</p>
+                    <div class="footer-payments">
+                        <img src="https://cdn-icons-png.flaticon.com/32/349/349221.png" alt="Visa">
+                        <img src="https://cdn-icons-png.flaticon.com/32/349/349228.png" alt="Mastercard">
+                        <img src="https://cdn-icons-png.flaticon.com/32/196/196565.png" alt="PayPal">
+                        <img src="https://cdn-icons-png.flaticon.com/32/5968/5968299.png" alt="UPI">
+                    </div>
+                    <div class="footer-legal">
+                        <a href="#privacy">Privacy Policy</a>
+                        <a href="#terms">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quick-view-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="" alt="Product" id="modal-product-image">
+                </div>
+                <div class="modal-info">
+                    <span class="modal-category" id="modal-category"></span>
+                    <h2 class="modal-title" id="modal-title"></h2>
+                    <div class="modal-rating" id="modal-rating"></div>
+                    <p class="modal-notes" id="modal-notes"></p>
+                    <p class="modal-description" id="modal-description">Experience the captivating essence of this
+                        exquisite fragrance. Crafted with premium ingredients and designed to leave a lasting impression
+                        throughout the day.</p>
+                    <div class="modal-price" id="modal-price"></div>
+                    <div class="modal-size">
+                        <label>Size:</label>
+                        <div class="size-options">
+                            <button class="size-btn">30ml</button>
+                            <button class="size-btn active">50ml</button>
+                            <button class="size-btn">100ml</button>
+                        </div>
+                    </div>
+                    <div class="modal-quantity">
+                        <label>Quantity:</label>
+                        <div class="quantity-selector">
+                            <button class="qty-btn minus">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary btn-lg btn-block">Add to Cart</button>
+                        <button class="btn btn-outline btn-lg"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
